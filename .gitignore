@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments / secrets
+fnol_env/
+venv/
+.venv/
+.env
+
+# MLflow
+mlruns/
+artifacts/
+
+# Datasets
+FNOL_DATASET/
+*.csv
+
+# Model binaries
+models/*.pkl
+
+# Notebooks (optional)
+*.ipynb

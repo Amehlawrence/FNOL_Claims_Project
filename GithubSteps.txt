@@ -1,0 +1,38 @@
+# 1. Navigate to project
+cd C:\Users\HP\Desktop\FNOL_Claims_Project
+# Removing any previous commits, not to use everything, only use it because i want to show you from scratch.
+rmdir /s /q .git
+
+# 3. Configure git
+git config --global user.name "Amehlawrence"
+git config --global user.email "amehlawrence55@gmail.com"
+
+# 4. Initial repository
+git init
+
+# 5. Add and commit
+
+git commit -m "initial commit: FNOL Insurance Ultimate Claim Intelligence"
+
+# 6. Add remote
+git remote add origin https://github.com/Amehlawrence/FNOL_Claims_Project.git
+
+
+# 7. Rename branch and push
+git branch -M main
+git push -U origin main
+
+# 8. check which files changes was made
+git status
+
+#9. add all changes
+git add .
+
+
+#10. Commit the changes
+git commit -m "Add new feature: description of changes"
+
+#11. push to github
+git push origin main
+
+
